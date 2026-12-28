@@ -219,7 +219,7 @@ if comprobar_password():
 
     st.header("Extractor de Solicitudes OVT a Excel")
     st.write("Esta aplicación extrae el contenido de las solicitudes OVT y genera un Excel.")
-    st.caption("Gentileza de Darío")
+    st.write("Esta aplicación es propiedad de Darío B. A.")
 
     st.markdown("<div style='margin-top: 30px;'></div>", unsafe_allow_html=True)
     archivos = st.file_uploader(
