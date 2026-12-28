@@ -10,8 +10,12 @@ st.markdown("""
 html, body, [class*="css"], h1, h2, h3, p, button, input {
     font-family: 'Consolas', monospace !important;
 }
+.stApp, [data-testid="stHeader"] {
+    background-color: #FDFBF7 !important;
+}
 </style>
 """, unsafe_allow_html=True)
+
 
 
 LIMITES_IRSC = {
