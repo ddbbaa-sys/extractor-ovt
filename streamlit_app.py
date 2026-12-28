@@ -5,6 +5,15 @@ from openpyxl.styles import PatternFill, Font, Alignment
 
 st.set_page_config(page_title="Extractor OVT a Excel", page_icon="📄", layout="centered")
 
+st.markdown("""
+<style>
+html, body, [class*="css"], h1, h2, h3, p, button, input {
+    font-family: 'Consolas', monospace !important;
+}
+</style>
+""", unsafe_allow_html=True)
+
+
 LIMITES_IRSC = {
     1: (994.29, 4751.70),
     2: (1025.05, 4408.80),
