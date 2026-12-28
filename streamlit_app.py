@@ -3,7 +3,7 @@ import streamlit as st
 import pdfplumber, openpyxl
 from openpyxl.styles import PatternFill, Font, Alignment
 
-st.set_page_config(page_title="Extractor OVT a Excel", page_icon="📄", layout="centered")
+st.set_page_config(page_title="Extractor OVT a Excel", page_icon="📄", layout="wide")
 
 st.markdown("""
 <style>
