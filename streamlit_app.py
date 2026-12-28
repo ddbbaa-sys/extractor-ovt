@@ -214,14 +214,20 @@ def comprobar_password():
     return False
 
 if comprobar_password():
+    if "uploader_key" not in st.session_state:
+        st.session_state.uploader_key = 0
+
     st.header("Extractor de Solicitudes OVT a Excel")
     st.write("Esta aplicación extrae el contenido de las solicitudes OVT y genera un Excel.")
-    st.write("Esta aplicación es propiedad de Darío B. A.")
+    st.caption("Gentileza de Darío")
 
-    st.markdown("<div style='margin-top: 40px;'></div>", unsafe_allow_html=True)
-    
-    
-    archivos = st.file_uploader("Arrastra o selecciona los archivos PDF", type=["pdf"], accept_multiple_files=True)
+    st.markdown("<div style='margin-top: 30px;'></div>", unsafe_allow_html=True)
+    archivos = st.file_uploader(
+        "Arrastra o selecciona los archivos PDF",
+        type=["pdf"],
+        accept_multiple_files=True,
+        key=f"pdf_uploader_{st.session_state.uploader_key}"
+    )
 
     if archivos:
         if st.button("Procesar PDFs y Generar Excel", type="primary"):
@@ -237,3 +243,9 @@ if comprobar_password():
                     )
                 except Exception as e:
                     st.error(f"Error al procesar: {e}")
+
+        st.markdown("<div style='margin-top: 15px;'></div>", unsafe_allow_html=True)
+        if st.button("🔄 Realizar nueva extracción"):
+            st.session_state.uploader_key += 1
+            st.rerun()
+
