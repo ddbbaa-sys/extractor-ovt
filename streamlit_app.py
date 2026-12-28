@@ -202,7 +202,7 @@ def comprobar_password():
 
 if comprobar_password():
     st.title("Extractor de Solicitudes OVT a Excel")
-    st.write("Esta aplicación extrae el contenido de las solicitudes OVT en Castellano y Catalán y conserva tus macros VBA.")
+    st.write("Esta aplicación extrae el contenido de las solicitudes OVT y genera un Excel.")
 
     archivos = st.file_uploader("Arrastra o selecciona los archivos PDF", type=["pdf"], accept_multiple_files=True)
 
