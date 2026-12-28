@@ -219,8 +219,7 @@ if comprobar_password():
     st.write("Esta aplicación es propiedad de Darío B. A.")
 
     st.markdown("<div style='margin-top: 40px;'></div>", unsafe_allow_html=True)
-    archivos = st.file_uploader("Arrastra o selecciona los archivos PDF", type=["pdf"], accept_multiple_files=True)
-
+    
     
     archivos = st.file_uploader("Arrastra o selecciona los archivos PDF", type=["pdf"], accept_multiple_files=True)
 
